@@ -1,0 +1,109 @@
+// ============================================
+// COLOR
+// ============================================
+
+$c-p1: #FFA1B9;
+$c-p150: #FFCCD9;
+$c-p2: #2C2074;
+
+$c-n1: #F2F2F2;
+$c-n2: #FFF6F8;
+$c-n3: #D9D9D9;
+$c-n4: #8C8274;
+$c-n5: #2A2623;
+
+$c-s1: #FF7A9C;
+$c-s2: #DFDBFF;
+$c-s3: #0DDBF2;
+$c-s4: #E44B72;
+
+$c-ao: #FF700F;
+$c-ay: #FFD218;
+$c-ab: #699DF2;
+$c-ap: #905DEF;
+$c-ar: #BA0008;
+$c-ag: #0DC46F;
+
+// ============================================
+// FONTS
+// ============================================
+
+$f-coco: 'Cocogoose Classic', sans-serif;
+$f-buba: 'Nighty', cursive;
+$f-lexi: 'OpenDyslexic', sans-serif;
+$f-hype: 'Atkinson Hyperlegible', monospace;
+
+$f-bold: 700;
+$f-text: 400;
+$f-thin: 300;
+
+$f-mobile: (
+    s: 14px,
+    bd: 16px,
+    bl: 18px,
+    h4: 24px,
+    h3: 32px,
+    h2: 40px,
+    h1: 44px
+);
+
+$f-desktop: (
+    s: 14px,
+    bd: 16px,
+    bl: 18px,
+    h4: 24px,
+    h3: 36px,
+    h2: 48px,
+    h1: 56px
+);
+
+// ============================================
+// BREAKPOINTS
+// ============================================
+
+$bp-l: 992px;
+$bp-s: 576px;
+
+// ============================================
+// SPACE
+// ============================================
+
+$s-mobile: (
+    xs: 5px,
+    s: 5px,
+    m: 15px,
+    l: 30px,
+    xl: 50px
+);
+
+$s-desktop: (
+    xs: 5px,
+    s: 10px,
+    m: 20px,
+    l: 40px,
+    xl: 80px
+);
+
+// ============================================
+// ICONS
+// ============================================
+
+.i-m {
+    @include icon(24px);
+}
+
+.i-s {
+    @include icon(18px);
+}
+
+.i-l {
+    @include icon(32px);
+}
+
+.i-void {
+    @include icon(24px, 400, 0);
+}
+
+.i-bold {
+    @include icon(24px, 700);
+}

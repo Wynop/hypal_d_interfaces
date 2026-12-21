@@ -1,0 +1,40 @@
+@use 'variables' as *;
+
+@mixin space($property, $size) {
+    #{$property}: map-get($s-mobile, $size);
+
+    @media (min-width: $bp-l) {
+        #{$property}: map-get($s-desktop, $size);
+    }
+}
+
+@mixin f-size($size) {
+    font-size: map-get($f-mobile, $size);
+
+    @media (min-width: $bp-l) {
+        font-size: map-get($f-desktop, $size);
+    }
+}
+
+@mixin icon($size: 24px, $weight: 400, $fill: 1) {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: $size;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    white-space: nowrap;
+    direction: ltr;
+
+    font-variation-settings:
+        'FILL' #{$fill},
+        'wght' #{$weight},
+        'GRAD' 0,
+        'opsz' #{$size};
+}

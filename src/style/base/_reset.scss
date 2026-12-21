@@ -1,0 +1,178 @@
+// ============================================
+// RESET GLOBAL
+// ============================================
+
+// Modelo de caja
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+// Eliminar márgenes y rellenos predeterminados
+* {
+    margin: 0;
+    padding: 0;
+}
+
+// Configuración del documento
+html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+html,
+body {
+    min-height: 100%;
+}
+
+// Configuración general del body
+body {
+    min-height: 100vh;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+// Contenedor principal de React
+#root {
+    min-height: 100vh;
+    isolation: isolate;
+}
+
+// ============================================
+// TIPOGRAFÍA
+// ============================================
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-size: inherit;
+    font-weight: inherit;
+    line-height: 1.2;
+}
+
+p {
+    overflow-wrap: break-word;
+}
+
+// Heredar la tipografía en elementos de formulario
+button,
+input,
+textarea,
+select {
+    font: inherit;
+    color: inherit;
+}
+
+// ============================================
+// ENLACES
+// ============================================
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+// ============================================
+// LISTAS
+// ============================================
+
+ul,
+ol {
+    list-style: none;
+}
+
+// ============================================
+// IMÁGENES Y MULTIMEDIA
+// ============================================
+
+img,
+picture,
+svg,
+video,
+canvas {
+    display: block;
+    max-width: 100%;
+}
+
+img,
+video {
+    height: auto;
+}
+
+iframe {
+    border: 0;
+}
+
+// ============================================
+// FORMULARIOS
+// ============================================
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+button:disabled {
+    cursor: not-allowed;
+}
+
+textarea {
+    resize: vertical;
+}
+
+fieldset {
+    min-width: 0;
+    border: none;
+}
+
+legend {
+    padding: 0;
+}
+
+// ============================================
+// TABLAS
+// ============================================
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    border-spacing: 0;
+}
+
+th {
+    text-align: inherit;
+}
+
+// ============================================
+// ACCESIBILIDAD
+// ============================================
+
+// Mantener un indicador de foco visible al navegar
+// mediante teclado
+:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
+}
+
+// Respetar las preferencias de movimiento del usuario
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
