@@ -1,8 +1,5 @@
 # Hypal
 
-**Prototipo**
-https://www.figma.com/design/8DK9qFCintnopDub00vUY1/Hypal-2.0?node-id=0-1&t=pEbRPl8PESDiQqaq-1
-
 **Conoce lo que comes.**
 
 Hypal es una aplicación diseñada para facilitar el acceso a la información nutricional de los alimentos y ayudar a los usuarios a tomar decisiones de consumo más conscientes e informadas.
@@ -25,6 +22,13 @@ El objetivo principal de Hypal es acercar la información nutricional al consumi
 
 El proyecto apuesta por una experiencia de usuario sencilla, un diseño accesible y una presentación clara de los datos, fomentando un consumo más informado y responsable.
 
-## Aviso
 
-La información proporcionada por Hypal tiene carácter informativo y no sustituye el asesoramiento de un profesional de la nutrición o de la salud.
+## Prototipos
+
+**Latest ASSETS**
+
+https://www.figma.com/design/6YavdsYzYKSu5hbZXsueA1/Toesa---UI?node-id=0-1&t=bhltWWHK94KePePi-1
+
+**OLD**
+
+https://www.figma.com/design/8DK9qFCintnopDub00vUY1/Hypal-2.0?node-id=0-1&t=pEbRPl8PESDiQqaq-1
